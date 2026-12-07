@@ -47,6 +47,7 @@ import type {
   InvertOptions,
   LevelOptions,
   MedianFilterOptions,
+  OpenToneOptions,
   PixelateOptions,
 } from './filters/index.ts';
 import {
@@ -61,6 +62,7 @@ import {
   invert,
   level,
   medianFilter,
+  openTone,
   pixelate,
   rawDirectConvolution,
   separableConvolution,
@@ -1063,6 +1065,17 @@ export class Image {
    */
   public level(options?: LevelOptions): Image {
     return level(this, options);
+  }
+
+  /**
+   * Spread the distinct tones of each color channel evenly over the output
+   * range, in step order. Pixels excluded by the optional mask keep their
+   * value and alpha channels are never modified.
+   * @param options - Open tone options.
+   * @returns The image with its tones opened.
+   */
+  public openTone(options?: OpenToneOptions): Image {
+    return openTone(this, options);
   }
 
   /**

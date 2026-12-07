@@ -8,6 +8,7 @@ export * from './gradientFilter.ts';
 export * from './hypotenuse.ts';
 export * from './invert.ts';
 export * from './level.ts';
+export * from './openTone.ts';
 export * from './or.ts';
 export * from './flip.ts';
 export * from './medianFilter.ts';
